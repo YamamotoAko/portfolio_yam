@@ -1,0 +1,20 @@
+.red,
+.green,
+.grape {
+  display: block;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+  &:hover {
+    transform: translateY(-0.5em);
+  }
+}
+.red {
+  color: #d02c2c;
+}
+.green {
+  color: #1fe91f;
+}
+.grape {
+  color: #b828ed;
+}
